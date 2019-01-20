@@ -15,6 +15,10 @@ _this page is under development_
     * Changing shutter speed to 1/6000 is not working. It changes to 1/8 instead. 
     * Cannot change ISO in M mode.
 
+* **K-S2**: :x:
+
+    The downloaded image has several artifacts (pink color, bad pixels) which makes it quite useless.
+
 ## MILC K-mount
 
 ## MILC Q-mount

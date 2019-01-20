@@ -8,6 +8,13 @@ _this page is under development_
 
 ## DSLR K series
 
+* **K-x** :heavy_check_mark: 
+
+    Probably one of the best supported camera model with a few bugs:
+    * There are image artifacts during timelapse videos if firmware 1.02 or 1.03 is used. It's better to use firmware 1.01    
+    * Changing shutter speed to 1/6000 is not working. It changes to 1/8 instead. 
+    * Cannot change ISO in M mode.
+
 ## MILC K-mount
 
 ## MILC Q-mount

@@ -10,6 +10,10 @@ _this page is under development_
 
     It is possible to connect to the camera and read status info, but it's not possible to take pictures. Read more info here: [Issue 36](https://github.com/asalamon74/pktriggercord/issues/36)
 
+* ***ist DL2** :question:
+
+    Never tried. It is basically the same as the Samsung GX-1L, so it's probably not working.
+
 ## DSLR K series
 
 * **K10D** :heavy_check_mark: 

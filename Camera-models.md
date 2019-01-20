@@ -6,6 +6,10 @@ _this page is under development_
 
 ## DSLR *ist series
 
+* **Samsung GX-1L** :x:
+
+    It is possible to connect to the camera and read status info, but it's not possible to take pictures. Read more info here: [Issue 36](https://github.com/asalamon74/pktriggercord/issues/36)
+
 ## DSLR K series
 
 * **K-x** :heavy_check_mark: 

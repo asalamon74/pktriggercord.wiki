@@ -12,6 +12,10 @@ _this page is under development_
 
 ## DSLR K series
 
+* **K10D** :heavy_check_mark: 
+
+    Support is quite good, this model was also supported by the official Pentax Remote Assistant. It requires firmware 1.20 or newer (see details: [Issue 23](https://github.com/asalamon74/pktriggercord/issues/23))
+
 * **K-7** :heavy_check_mark: 
 
     This model is very similar to K-x, quite good support, see the details there.

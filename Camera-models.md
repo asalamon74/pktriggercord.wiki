@@ -18,11 +18,25 @@ _this page is under development_
 
 * **K10D** :heavy_check_mark: 
 
-    Support is quite good, this model was also supported by the official Pentax Remote Assistant. It requires firmware 1.20 or newer (see details: [Issue 23](https://github.com/asalamon74/pktriggercord/issues/23))
+    Support is quite good, this model was also supported by the official Pentax Remote Assistant. It requires firmware 1.20 or newer (see details: [Issue 23](https://github.com/asalamon74/pktriggercord/issues/23)).
+
+    This was the first supported camera model by [PK-Remote](http://pkremote.sourceforge.net/) the predecessor of PkTriggerCord.
 
 * **Samsung GX-10** :heavy_check_mark:
 
     It's a renamed version of K10D, support level is the same.
+
+* **K20D** :heavy_check_mark: 
+ 
+    Support is quite good, this model was also supported by the official Pentax Remote Assistant.
+
+    This was the second supported camera model by [PK-Remote](http://pkremote.sourceforge.net/) the predecessor of PkTriggerCord.
+
+* **Samsung GX-20** :heavy_check_mark:
+
+    It's a renamed version of K20D, support level is the same.
+
+  
 
 * **K-7** :heavy_check_mark: 
 

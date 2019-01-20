@@ -20,6 +20,10 @@ _this page is under development_
 
     Support is quite good, this model was also supported by the official Pentax Remote Assistant. It requires firmware 1.20 or newer (see details: [Issue 23](https://github.com/asalamon74/pktriggercord/issues/23))
 
+* **Samsung GX-10** :heavy_check_mark:
+
+    It's a renamed version of K10D, support level is the same.
+
 * **K-7** :heavy_check_mark: 
 
     This model is very similar to K-x, quite good support, see the details there.

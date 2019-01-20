@@ -35,6 +35,10 @@ _this page is under development_
     * Changing shutter speed to 1/6000 is not working. It changes to 1/8 instead. 
     * Cannot change ISO in M mode.
 
+* **K-r** :heavy_check_mark: 
+
+    This model is very similar to K-x, quite good support, see the details there.
+
 * **K-S2**: :x:
 
     The downloaded image has several artifacts (pink color, bad pixels) which makes it quite useless.

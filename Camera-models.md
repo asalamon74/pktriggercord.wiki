@@ -12,6 +12,10 @@ _this page is under development_
 
 ## DSLR K series
 
+* **K-7** :heavy_check_mark: 
+
+    This model is very similar to K-x, quite good support, see the details there.
+
 * **K-x** :heavy_check_mark: 
 
     Probably one of the best supported camera model with a few bugs:

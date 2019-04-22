@@ -1,8 +1,19 @@
 # Camera models
 
-This page list the camera models supported / unsupported by PkTriggerCord. It also tries to describe the limitations or bugs of specific camera models.
+This page list the camera models supported / unsupported by
+PkTriggerCord. This page also tries to describe the limitations, firmware
+requirements, or bugs of specific camera models. When possible it
+links to GitHub issues where more info can be found.
 
-_this page is under development_
+:heavy_check_mark: Camera model is supported. It is
+still possible that there are several smaller bugs.
+
+:heavy_check_mark: :beetle: Camera model is supported, but there are
+serious bugs.
+
+:question: Never tried, or tried with a very old version.
+
+:x: Not working.
 
 ## DSLR *ist series
 
@@ -117,7 +128,7 @@ Support is quite good. US renamed version of K-m.
 
 ## MILC K-mount
 
-* **K-01**: :heavey_check_mark: :beetle:
+* **K-01**: :heavy_check_mark: :beetle:
 
     Quite buggy, bulb is not working (See details: [Issue 24](https://github.com/asalamon74/pktriggercord/issues/24))
 

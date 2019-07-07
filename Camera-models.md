@@ -98,6 +98,10 @@ Support is quite good. US renamed version of K-m.
 
     This model is very similar to K-x, quite good support, see the details there.
 
+* **K-5** :heavy_check_mark:
+
+    Quite good support.
+
 * **K-S1**: :question:
 
     Last info is from 2017, it was not working back then. The problems were

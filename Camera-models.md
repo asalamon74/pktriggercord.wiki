@@ -130,6 +130,11 @@ serious bugs.
 
     Need more testing, bulb might not work (See details: [Issue 34](https://github.com/asalamon74/pktriggercord/issues/34))
 
+* **K-3 II**: :question: 
+
+    Lens correction has to be turned off (See details: [Issue 35](https://github.com/asalamon74/pktriggercord/issues/35))
+
+
 ## MILC K-mount
 
 * **K-01**: :heavy_check_mark: :beetle:

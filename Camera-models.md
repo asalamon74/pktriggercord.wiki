@@ -81,7 +81,7 @@ serious bugs.
 
 * **K2000** :heavy_check_mark:
 
-Support is quite good. US renamed version of K-m.
+    Support is quite good. US renamed version of K-m.
 
 * **K-7** :heavy_check_mark:
 
